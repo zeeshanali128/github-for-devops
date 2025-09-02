@@ -1,0 +1,15 @@
+git init
+ls -a
+git init
+git status
+python3 testing.py 
+git add testing.py 
+git rm --cache testing.py 
+git add .
+git commit -m "testing files added"
+git config --global user.name "zeeshanali128"
+git config --global user.email "zeeshan.arahim@gmail.com"
+git commit -m "testing files added"
+git rm testing.py 
+git restore testing.py
+git restore testing.py
